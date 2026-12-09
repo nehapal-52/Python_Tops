@@ -1,3 +1,4 @@
+#Task 1:
 shelf = ["Python","Java","C","PHP","HTML","CSS","Python Basics"]
 
 while True:
@@ -21,6 +22,8 @@ while True:
         else:
             print("Book not found")
 
+
+    #Task 2:
     elif choice == 3:
         title = input("Enter book name: ")
         position = int(input("Enter position: "))
@@ -32,6 +35,8 @@ while True:
 
         print("Updated shelf:", shelf)
 
+
+    #Task 3:
     elif choice == 4:
         if len(shelf) > 0:
             book = shelf.pop()
@@ -39,6 +44,8 @@ while True:
         else:
             print("Shelf is empty")
 
+
+    #Task 4:
     elif choice == 5:
         print("Z to A:", sorted(shelf, reverse=True))
 
